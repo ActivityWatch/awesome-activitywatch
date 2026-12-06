@@ -119,6 +119,7 @@ ActivityWatch comes with two watchers enabled by default:
 - [aw-watcher-win-vdesktop](https://github.com/petrroll/aw-watcher-win-vdesktop) - Periodic tracker of currently used virtual desktop's name on Windows 10/11.
 - [aw-watcher-ms-presence](https://github.com/petrroll/aw-watcher-ms-presence) - Tracker of current Microsoft 365 presence as reported by local Microsoft Teams application.
 - [aw-workspace-watcher-win](https://github.com/masawik/aw-workspace-watcher-win) - Tracks Windows virtual desktops with work/personal contexts and an AFK-aware dashboard by @masawik
+- [aw-watcher-rex](https://github.com/waynehoover/aw-watcher-rex) - Tracks the focused session of the Rex terminal and the program in its pane (shell, Claude Code, Codex, ...) by @waynehoover
 
 We also maintain a list of [watchers in the documentation](https://docs.activitywatch.net/en/latest/watchers.html).
 
