@@ -120,6 +120,7 @@ ActivityWatch comes with two watchers enabled by default:
 - [aw-watcher-ms-presence](https://github.com/petrroll/aw-watcher-ms-presence) - Tracker of current Microsoft 365 presence as reported by local Microsoft Teams application.
 - [aw-workspace-watcher-win](https://github.com/masawik/aw-workspace-watcher-win) - Tracks Windows virtual desktops with work/personal contexts and an AFK-aware dashboard by @masawik
 - [aw-watcher-rex](https://github.com/waynehoover/aw-watcher-rex) - Tracks the focused session of the Rex terminal and the program in its pane (shell, Claude Code, Codex, ...) by @waynehoover
+- [aw-claude-tab-title](https://github.com/TH3JU1C3/aw-claude-tab-title) - Adds `[Chat]` or `[Code]` to the Claude desktop app's window title on Windows, so aw-watcher-window can tell them apart (creates no bucket) by @TH3JU1C3
 
 We also maintain a list of [watchers in the documentation](https://docs.activitywatch.net/en/latest/watchers.html).
 
