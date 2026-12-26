@@ -60,6 +60,7 @@ The ActivityWatch ecosystem provides client libraries to help developers interac
 
 - [activitywatch-plasmoid](https://github.com/NicoWeio/activitywatch-plasmoid), a KDE Plasma widget for ActivityWatch
 - [activitywatch-status-gnome-shell](https://extensions.gnome.org/extension/7774/activitywatch-status/), GNOME Shell extension that shows the total time spent today ([source](https://codeberg.org/cweiske/activitywatch-status-gnome-shell))
+- [aw-widgets](https://github.com/Frank0427/aw-widgets), native macOS widgets that show screen time by ActivityWatch category using your own rules and colors
 
 # Watchers :watch:
 
