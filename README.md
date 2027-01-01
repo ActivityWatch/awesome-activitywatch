@@ -133,11 +133,10 @@ Have you written a watcher? Submit a PR to have it included here!
 
 Tools for migrating historical time tracking data from other tools into ActivityWatch:
 
-- [aw-import-toggl](https://github.com/TimeToBuildBob/aw-import-toggl) - Import Toggl Track time entries from CSV export into ActivityWatch
-- [aw-import-rescuetime](https://github.com/TimeToBuildBob/aw-import-rescuetime) - Import RescueTime activity data from CSV export into ActivityWatch
-- [aw-import-manictime](https://github.com/TimeToBuildBob/aw-import-manictime) - Import ManicTime data directly from its SQLite database into ActivityWatch
-- [aw-import-clockify](https://github.com/TimeToBuildBob/aw-import-clockify) - Import Clockify time entries via API into ActivityWatch
-- [aw-import-harvest](https://github.com/TimeToBuildBob/aw-import-harvest) - Import Harvest time entries via API into ActivityWatch
+- [aw-import-toggl](https://github.com/TimeToBuildBob/aw-import-toggl) - Import Toggl Track time entries from its detailed CSV report (a paid feature of Toggl)
+- [aw-import-rescuetime](https://github.com/TimeToBuildBob/aw-import-rescuetime) - Import your RescueTime history, with an API key from RescueTime (not yet tried with a real key)
+- [aw-import-manictime](https://github.com/TimeToBuildBob/aw-import-manictime) - Import ManicTime's programs, window titles, time away and tags directly from its database on Windows
+- [aw-import-clockify](https://github.com/TimeToBuildBob/aw-import-clockify) - Import Clockify time entries via API (WIP: shown on the Timeline only, and importing twice stores everything twice)
 - [aw-import-screentime](https://github.com/ActivityWatch/aw-import-screentime) - Import macOS Screen Time data into ActivityWatch (official)
 
 # Sync
